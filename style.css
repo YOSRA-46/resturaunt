@@ -1,0 +1,43 @@
+/* Hero Section */
+.hero {
+    height: 90vh;
+    background: linear-gradient(
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    ),
+    url("./image0/hero.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+/* Cards */
+.card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.card {
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* About Image */
+#about img {
+    max-height: 400px;
+    object-fit: cover;
+    width: 100%;
+}
+
+/* Footer Icons */
+footer i {
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+footer i:hover {
+    color: orange;
+}
